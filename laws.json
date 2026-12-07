@@ -1,0 +1,884 @@
+[
+ {
+  "act": "8/2021",
+  "file": "008-2021_Sb_katalog_odpadu.docx",
+  "title": "Waste catalogue",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2023 (445/2022 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2021/8"
+ },
+ {
+  "act": "44/1988",
+  "file": "044-1988_Sb_ochrana_nerostneho_bohatstvi.docx",
+  "title": "Mining Act — mineral resources",
+  "area": "Geology",
+  "priority": "Н",
+  "status": "Current version from 1. 7. 2025 (218/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1988/44"
+ },
+ {
+  "act": "50/1978",
+  "file": "050-1978_Sb_zpusobilost_elektrotechnika.docx",
+  "title": "Electrical personnel qualification (REPEALED)",
+  "area": "Operation",
+  "priority": "—",
+  "status": "Past version 1. 9. 1982 - 30. 6. 2022 (98/1982 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1978/50"
+ },
+ {
+  "act": "61/1988",
+  "file": "061-1988_Sb_hornicka_cinnost_vrtani.docx",
+  "title": "Mining activity, explosives, Mining Authority (ČBÚ)",
+  "area": "Geology",
+  "priority": "Н",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1988/61"
+ },
+ {
+  "act": "73/2012",
+  "file": "073-2012_Sb_ochrana_ozonove_vrstvy_F_plyny.docx",
+  "title": "F-gases, ozone layer",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 7. 2025 (218/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/73"
+ },
+ {
+  "act": "73/2023",
+  "file": "073-2023_Sb_podminenost_gospodareni.docx",
+  "title": "Conditionality — support conditions",
+  "area": "Substrate",
+  "priority": "3",
+  "status": "Current version from 1. 10. 2026 (167/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2023/73"
+ },
+ {
+  "act": "76/2002",
+  "file": "076-2002_Sb_integrovana_prevence_IPPC.docx",
+  "title": "IPPC — integrated permit",
+  "area": "Permits",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2024 (284/2021 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2002/76"
+ },
+ {
+  "act": "82/2011",
+  "file": "082-2011_Sb_mereni_elektriny.docx",
+  "title": "Electricity metering (REPEALED 31.12.2020)",
+  "area": "Metrology",
+  "priority": "—",
+  "status": "Past version 1. 6. 2016 - 31. 12. 2020 (152/2016 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2011/82"
+ },
+ {
+  "act": "87/2025",
+  "file": "087-2025_Sb_lex_OZE_III.docx",
+  "title": "Lex RES III",
+  "area": "Market",
+  "priority": "2",
+  "status": "Current version from 1. 8. 2026",
+  "url": "https://e-sbirka.gov.cz/sb/2025/87"
+ },
+ {
+  "act": "100/2001",
+  "file": "100-2001_Sb_posuzovani_vlivu_EIA.docx",
+  "title": "EIA — environmental impact assessment",
+  "area": "Permits",
+  "priority": "1",
+  "status": "Current version from 1. 8. 2025 (87/2025 Sb., 223/2025 Sb.",
+  "url": "https://e-sbirka.gov.cz/sb/2001/100"
+ },
+ {
+  "act": "108/2011",
+  "file": "108-2011_Sb_mereni_plynu.docx",
+  "title": "Gas metering (amended by 413/2025)",
+  "area": "Gas",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2026 (413/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2011/108"
+ },
+ {
+  "act": "114/1992",
+  "file": "114-1992_Sb_ochrana_prirody_krajiny.docx",
+  "title": "Nature and landscape protection",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1992/114"
+ },
+ {
+  "act": "116/2016",
+  "file": "116-2016_Sb_ATEX_vybusna_zarizeni.docx",
+  "title": "ATEX — equipment conformity assessment",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 20. 4. 2016",
+  "url": "https://e-sbirka.gov.cz/sb/2016/116"
+ },
+ {
+  "act": "133/1985",
+  "file": "133-1985_Sb_pozarni_ochrana.docx",
+  "title": "Fire protection",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 30. 8. 2025 (292/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1985/133"
+ },
+ {
+  "act": "146/2024",
+  "file": "146-2024_Sb_pozadavky_na_vystavbu.docx",
+  "title": "Building requirements (amended by 97/2026)",
+  "area": "Construction",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2026 (97/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2024/146"
+ },
+ {
+  "act": "148/2023",
+  "file": "148-2023_Sb_jednotne_environmentalni_stanovisko.docx",
+  "title": "JES — single environmental statement",
+  "area": "Permits",
+  "priority": "1",
+  "status": "Current version from 1. 8. 2025 (223/2025 Sb., 249/2025 Sb",
+  "url": "https://e-sbirka.gov.cz/sb/2023/148"
+ },
+ {
+  "act": "156/1998",
+  "file": "156-1998_Sb_hnojiva.docx",
+  "title": "Fertilisers — legal status of digestate",
+  "area": "Substrate",
+  "priority": "1",
+  "status": "Current version from 1. 4. 2025 (70/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1998/156"
+ },
+ {
+  "act": "165/2012",
+  "file": "165-2012_Sb_podporovane_zdroje_energie.docx",
+  "title": "RES support, biomethane auctions",
+  "area": "Market",
+  "priority": "1",
+  "status": "Current version from 1. 8. 2026 (87/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/165"
+ },
+ {
+  "act": "166/1999",
+  "file": "166-1999_Sb_veterinarni_pece.docx",
+  "title": "Veterinary Act, animal by-products",
+  "area": "Substrate",
+  "priority": "1",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1999/166"
+ },
+ {
+  "act": "166/2022",
+  "file": "166-2022_Sb_vykazovani_energie_biometan.docx",
+  "title": "Biomethane quality (§ 15), odorisation, metering",
+  "area": "Gas",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2026 (568/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2022/166"
+ },
+ {
+  "act": "183/2006",
+  "file": "183-2006_Sb_stavebni_zakon_stary.docx",
+  "title": "Old Building Act (replaced)",
+  "area": "Construction",
+  "priority": "Н",
+  "status": "Past version 31. 12. 2023 - 31. 12. 2023 (465/2023 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2006/183"
+ },
+ {
+  "act": "190/2022",
+  "file": "190-2022_Sb_vyhrazena_elektricka_zarizeni.docx",
+  "title": "Reserved technical equipment — electrical",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2024 (175/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2022/190"
+ },
+ {
+  "act": "191/2022",
+  "file": "191-2022_Sb_vyhrazena_plynova_zarizeni.docx",
+  "title": "Reserved technical equipment — gas",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2024 (175/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2022/191"
+ },
+ {
+  "act": "192/2022",
+  "file": "192-2022_Sb_vyhrazena_tlakova_zarizeni_PED.docx",
+  "title": "Reserved technical equipment — pressure",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2024 (175/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2022/192"
+ },
+ {
+  "act": "194/2022",
+  "file": "194-2022_Sb_odborna_zpusobilost.docx",
+  "title": "Personnel qualification for reserved equipment",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2024 (175/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2022/194"
+ },
+ {
+  "act": "201/2012",
+  "file": "201-2012_Sb_ochrana_ovzdusi.docx",
+  "title": "Air protection",
+  "area": "Environment",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2026 (42/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/201"
+ },
+ {
+  "act": "215/2026",
+  "file": "215-2026_Sb_novela_stavebniho_zakona.txt",
+  "title": "Building Act amendment 215/2026 (raw text)",
+  "area": "Construction",
+  "priority": "1",
+  "status": null,
+  "url": "https://e-sbirka.gov.cz/sb/2026/215"
+ },
+ {
+  "act": "224/2015",
+  "file": "224-2015_Sb_prevence_havarii_SevesoIII.docx",
+  "title": "Seveso III — major accident prevention",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2025 (218/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2015/224"
+ },
+ {
+  "act": "225/2015",
+  "file": "225-2015_Sb_seveso_fyzicka_ochrana.docx",
+  "title": "Seveso — physical protection of sites",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 10. 2015",
+  "url": "https://e-sbirka.gov.cz/sb/2015/225"
+ },
+ {
+  "act": "226/2015",
+  "file": "226-2015_Sb_seveso_zona_havarijniho_planovani.docx",
+  "title": "Seveso — emergency planning zone",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2022 (311/2021 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2015/226"
+ },
+ {
+  "act": "227/2015",
+  "file": "227-2015_Sb_seveso_bezpecnostni_dokumentace.docx",
+  "title": "Seveso — safety documentation",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 23. 8. 2023 (244/2023 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2015/227"
+ },
+ {
+  "act": "227/2018",
+  "file": "227-2018_Sb_cross_compliance.docx",
+  "title": "Cross-compliance",
+  "area": "Substrate",
+  "priority": "3",
+  "status": "Current version from 1. 4. 2024 (33/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2018/227"
+ },
+ {
+  "act": "228/2015",
+  "file": "228-2015_Sb_seveso_informace_verejnost.docx",
+  "title": "Seveso — public information",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 10. 2015",
+  "url": "https://e-sbirka.gov.cz/sb/2015/228"
+ },
+ {
+  "act": "229/2015",
+  "file": "229-2015_Sb_seveso_plan_kontrol.docx",
+  "title": "Seveso — inspection plan",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 10. 2015",
+  "url": "https://e-sbirka.gov.cz/sb/2015/229"
+ },
+ {
+  "act": "22/1997",
+  "file": "22_1997 Sb en-US.docx",
+  "title": "Act No. 22/1997 (EN)",
+  "area": "Safety",
+  "priority": "2",
+  "status": "CZ закон",
+  "url": "https://e-sbirka.gov.cz/sb/1997/22"
+ },
+ {
+  "act": "22/1997",
+  "file": "22_1997 Sb.docx",
+  "title": "Act No. 22/1997 (CZ)",
+  "area": "Safety",
+  "priority": "2",
+  "status": "CZ закон",
+  "url": "https://e-sbirka.gov.cz/sb/1997/22"
+ },
+ {
+  "act": "246/2001",
+  "file": "246-2001_Sb_pozarni_prevence.docx",
+  "title": "Fire prevention",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2026 (467/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2001/246"
+ },
+ {
+  "act": "249/2025",
+  "file": "249-2025_Sb_urychleni_OZE_ZOZE.docx",
+  "title": "Acceleration of renewables deployment",
+  "area": "Market",
+  "priority": "С",
+  "status": "Current version from 1. 8. 2025",
+  "url": "https://e-sbirka.gov.cz/sb/2025/249"
+ },
+ {
+  "act": "250/2021",
+  "file": "250-2021_Sb_bezpecnost_prace_vyhrazena_zarizeni.docx",
+  "title": "Occupational safety for reserved equipment",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 11. 2025 (318/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2021/250"
+ },
+ {
+  "act": "254/2001",
+  "file": "254-2001_Sb_vodni_zakon.docx",
+  "title": "Water Act",
+  "area": "Environment",
+  "priority": "1",
+  "status": "Current version from 1. 6. 2026 (182/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2001/254"
+ },
+ {
+  "act": "256/2013",
+  "file": "256-2013_Sb_katastr_nemovitosti.docx",
+  "title": "Real estate cadastre",
+  "area": "Construction",
+  "priority": "2",
+  "status": "Current version from 1. 10. 2025 (287/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2013/256"
+ },
+ {
+  "act": "258/2000",
+  "file": "258-2000_Sb_ochrana_verejneho_zdravi.docx",
+  "title": "Public health protection",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2000/258"
+ },
+ {
+  "act": "261/2009",
+  "file": "261-2009_Sb_NPP_Javorovy_vrch_NEIRELEVANTNI.docx",
+  "title": "Javorový vrch nature monument",
+  "area": "—",
+  "priority": "—",
+  "status": "Current version from 1. 10. 2009",
+  "url": "https://e-sbirka.gov.cz/sb/2009/261"
+ },
+ {
+  "act": "262/2006",
+  "file": "262-2006_Sb_zakonik_prace.docx",
+  "title": "Labour Code",
+  "area": "Safety",
+  "priority": "2",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2006/262"
+ },
+ {
+  "act": "262/2012",
+  "file": "262-2012_Sb_nitratova_smernice_ZOD.docx",
+  "title": "Nitrate vulnerable zones (NVZ)",
+  "area": "Substrate",
+  "priority": "2",
+  "status": "Current version from 1. 7. 2024 (193/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/262"
+ },
+ {
+  "act": "272/2011",
+  "file": "272-2011_Sb_hluk_a_vibrace.docx",
+  "title": "Noise and vibration limits",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 7. 2023 (433/2022 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2011/272"
+ },
+ {
+  "act": "273/2021",
+  "file": "273-2021_Sb_podrobnosti_nakladani_s_odpady.docx",
+  "title": "Waste handling details",
+  "area": "Environment",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2026 (557/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2021/273"
+ },
+ {
+  "act": "274/2001",
+  "file": "274-2001_Sb_vodovody_kanalizace.docx",
+  "title": "Water supply and sewerage",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 7. 2025 (218/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2001/274"
+ },
+ {
+  "act": "283/2021",
+  "file": "283-2021_Sb_stavebni_zakon_novy.docx",
+  "title": "Building Act",
+  "area": "Construction",
+  "priority": "1",
+  "status": "Current version from 11. 6. 2026 (195/2022 Sb., 91/2026 Sb",
+  "url": "https://e-sbirka.gov.cz/sb/2021/283"
+ },
+ {
+  "act": "303/2023",
+  "file": "303-2023_Sb_novela_266-1994_drahy_NEIRELEVANTNI.docx",
+  "title": "Railways Act amendment",
+  "area": "—",
+  "priority": "—",
+  "status": "Current version from 1. 11. 2023",
+  "url": "https://e-sbirka.gov.cz/sb/2023/303"
+ },
+ {
+  "act": "309/2006",
+  "file": "309-2006_Sb_bezpecnost_ochrana_zdravi_pri_praci.docx",
+  "title": "Occupational safety and health",
+  "area": "Safety",
+  "priority": "2",
+  "status": "Current version from 1. 11. 2025 (318/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2006/309"
+ },
+ {
+  "act": "310/2013",
+  "file": "310-2013_Sb_novela_165-2012_podporovane_zdroje.docx",
+  "title": "Amendment to 165/2012 (historical wording)",
+  "area": "Market",
+  "priority": "Н",
+  "status": "Current version from 1. 1. 2022 (382/2021 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2013/310"
+ },
+ {
+  "act": "311/2006",
+  "file": "311-2006_Sb_pohonne_hmoty.docx",
+  "title": "Motor fuels Act",
+  "area": "Market/Fuel",
+  "priority": "1",
+  "status": "Current version from 1. 8. 2025 (87/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2006/311"
+ },
+ {
+  "act": "330/2012",
+  "file": "330-2012_Sb_posuzovani_znecisteni_ovzdusi.docx",
+  "title": "Ambient air pollution assessment (immissions)",
+  "area": "Environment",
+  "priority": "3",
+  "status": "Current version from 1. 5. 2025 (91/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/330"
+ },
+ {
+  "act": "334/1992",
+  "file": "334-1992_Sb_ochrana_ZPF.docx",
+  "title": "Agricultural land fund protection",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 10. 2025 (287/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1992/334"
+ },
+ {
+  "act": "344/2012",
+  "file": "344-2012_Sb_stav_nouze_plynarenstvi.docx",
+  "title": "Gas emergency state",
+  "area": "Gas",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2025 (171/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/344"
+ },
+ {
+  "act": "349/2015",
+  "file": "349-2015_Sb_pravidla_trhu_s_plynem.docx",
+  "title": "Gas market rules",
+  "area": "Gas",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2026 (166/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2015/349"
+ },
+ {
+  "act": "350/2011",
+  "file": "350-2011_Sb_chemicke_latky.docx",
+  "title": "Chemical substances (REACH/CLP)",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2021 (543/2020 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2011/350"
+ },
+ {
+  "act": "353/2003",
+  "file": "353-2003_Sb_spotrebni_dane.docx",
+  "title": "Excise duties",
+  "area": "Tax",
+  "priority": "1",
+  "status": "Current version from 1. 1. 2026 (349/2023 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2003/353"
+ },
+ {
+  "act": "359/2020",
+  "file": "359-2020_Sb_mereni_elektriny.docx",
+  "title": "Electricity metering (replaces 82/2011)",
+  "area": "Metrology",
+  "priority": "2",
+  "status": "Current version from 1. 8. 2026 (180/2025 Sb., 12/2026 Sb.",
+  "url": "https://e-sbirka.gov.cz/sb/2020/359"
+ },
+ {
+  "act": "361/2007",
+  "file": "361-2007_Sb_podminky_ochrany_zdravi_pri_praci.docx",
+  "title": "Health protection at work",
+  "area": "Safety",
+  "priority": "2",
+  "status": "Current version from 1. 9. 2026 (473/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2007/361"
+ },
+ {
+  "act": "377/2013",
+  "file": "377-2013_Sb_normy_vyuziti_dusiku.docx",
+  "title": "Nitrogen uptake norms by crop",
+  "area": "Substrate",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2026 (227/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2013/377"
+ },
+ {
+  "act": "382/2021",
+  "file": "382-2021_Sb_novela_165-2012_podporovane_zdroje_2.docx",
+  "title": "Amendment to 165/2012",
+  "area": "Market",
+  "priority": "С",
+  "status": "Current version from 10. 9. 2025 (330/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2021/382"
+ },
+ {
+  "act": "383/2012",
+  "file": "383-2012_Sb_obchodovani_s_kvotami_ETS.docx",
+  "title": "EU ETS — Czech implementation",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2026 (481/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/383"
+ },
+ {
+  "act": "406/2000",
+  "file": "406-2000_Sb_hospodareni_energii.docx",
+  "title": "Energy management",
+  "area": "Energy",
+  "priority": "2",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2000/406"
+ },
+ {
+  "act": "406/2004",
+  "file": "406-2004_Sb_bezpecnost_pri_praci_vybuch.docx",
+  "title": "OSH in explosive atmospheres (DOPV)",
+  "area": "Safety",
+  "priority": "1",
+  "status": "Current version from 1. 9. 2004",
+  "url": "https://e-sbirka.gov.cz/sb/2004/406"
+ },
+ {
+  "act": "415/2012",
+  "file": "415-2012_Sb_emise_znecistovani.docx",
+  "title": "Emission limits and their determination",
+  "area": "Environment",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2026 (398/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2012/415"
+ },
+ {
+  "act": "416/2009",
+  "file": "416-2009_Sb_liniovy_zakon.docx",
+  "title": "Linear Infrastructure Act",
+  "area": "Construction",
+  "priority": "С",
+  "status": "Current version from 1. 1. 2026 (202/2023 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2009/416"
+ },
+ {
+  "act": "450/2005",
+  "file": "450-2005_Sb_havarijni_plan_vodni_zakon.docx",
+  "title": "Prevention of accidental water pollution",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 9. 2014 (66/2014 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2005/450"
+ },
+ {
+  "act": "458/2000",
+  "file": "458-2000_Sb_energeticky_zakon.docx",
+  "title": "Energy Act",
+  "area": "Gas",
+  "priority": "1",
+  "status": "Current version from 1. 11. 2026 (197/2026 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2000/458"
+ },
+ {
+  "act": "469/2023",
+  "file": "469-2023_Sb_lex_OZE_II.docx",
+  "title": "Lex RES II",
+  "area": "Market",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2025",
+  "url": "https://e-sbirka.gov.cz/sb/2023/469"
+ },
+ {
+  "act": "474/2000",
+  "file": "474-2000_Sb_pozadavky_na_hnojiva.docx",
+  "title": "Fertiliser requirements, registration",
+  "area": "Substrate",
+  "priority": "1",
+  "status": "Current version from 1. 12. 2024 (309/2024 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2000/474"
+ },
+ {
+  "act": "481/2024",
+  "file": "481-2024_Sb_ETS2.docx",
+  "title": "ETS2",
+  "area": "Environment",
+  "priority": "2",
+  "status": "Current version from 1. 1. 2026",
+  "url": "https://e-sbirka.gov.cz/sb/2024/481"
+ },
+ {
+  "act": "488/2021",
+  "file": "488-2021_Sb_podminky_pripojeni_plynarenska_soustava.docx",
+  "title": "Gas system connection (amended by 369/2025)",
+  "area": "Gas",
+  "priority": "1",
+  "status": "Current version from 3. 10. 2025 (369/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2021/488"
+ },
+ {
+  "act": "500/2004",
+  "file": "500-2004_Sb_spravni_rad.docx",
+  "title": "Administrative Procedure Code",
+  "area": "Permits",
+  "priority": "2",
+  "status": "Current version from 1. 7. 2025 (218/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2004/500"
+ },
+ {
+  "act": "505/1990",
+  "file": "505-1990_Sb_metrologie.docx",
+  "title": "Metrology",
+  "area": "Metrology",
+  "priority": "2",
+  "status": "Current version from 1. 7. 2021 (152/2021 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/1990/505"
+ },
+ {
+  "act": "516/2020",
+  "file": "516-2020_Sb_kvalita_pohonnych_hmot.docx",
+  "title": "Fuel quality requirements",
+  "area": "Market/Fuel",
+  "priority": "1",
+  "status": "Current version from 1. 11. 2025 (271/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2020/516"
+ },
+ {
+  "act": "541/2020",
+  "file": "541-2020_Sb_odpadovy_zakon.docx",
+  "title": "Waste Act",
+  "area": "Environment",
+  "priority": "1",
+  "status": "Current version from 1. 7. 2025 (218/2025 Sb.)",
+  "url": "https://e-sbirka.gov.cz/sb/2020/541"
+ },
+ {
+  "act": "634/2004",
+  "file": "634-2004_Sb_spravni_poplatky.docx",
+  "title": "Administrative fees",
+  "area": "Permits",
+  "priority": "3",
+  "status": "Current version from 1. 9. 2026 (217/2005 Sb., 130/2026 Sb",
+  "url": "https://e-sbirka.gov.cz/sb/2004/634"
+ },
+ {
+  "act": "ČSN EN 1775",
+  "file": "CSN_EN_1775_plynovody_v_budovach.pdf",
+  "title": "Gas pipework in buildings ≤5 bar",
+  "area": "Gas",
+  "priority": "С",
+  "status": null,
+  "url": "https://csnonline.agentura-cas.cz/"
+ },
+ {
+  "act": "1013/2006",
+  "file": "EU_1013-2006_prepravy_odpadu_CZ.docx",
+  "title": "Transboundary waste shipments",
+  "area": "Substrate",
+  "priority": "3",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32006R1013"
+ },
+ {
+  "act": "1069/2009",
+  "file": "EU_1069-2009_animal_by_products.pdf",
+  "title": "Animal by-products (ABP)",
+  "area": "Substrate",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32009R1069"
+ },
+ {
+  "act": "1227/2011",
+  "file": "EU_1227-2011_REMIT_energy_market_integrity.pdf",
+  "title": "REMIT",
+  "area": "Market",
+  "priority": "2",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32011R1227"
+ },
+ {
+  "act": "142/2011",
+  "file": "EU_142-2011_ABP_implementace.pdf",
+  "title": "ABP implementing rules",
+  "area": "Substrate",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32011R0142"
+ },
+ {
+  "act": "2003/96",
+  "file": "EU_2003-96_zdaneni_energie_CZ.docx",
+  "title": "EU energy taxation",
+  "area": "Tax",
+  "priority": "3",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32003L0096"
+ },
+ {
+  "act": "2010/75",
+  "file": "EU_2010-75_IED_industrial_emissions.pdf",
+  "title": "IED — industrial emissions",
+  "area": "Environment",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32010L0075"
+ },
+ {
+  "act": "2014/68",
+  "file": "EU_2014-68_PED_pressure_equipment.pdf",
+  "title": "PED — pressure equipment",
+  "area": "Safety",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32014L0068"
+ },
+ {
+  "act": "2018/2001",
+  "file": "EU_2018-2001_RED_II_CZ.docx",
+  "title": "RED II",
+  "area": "Market",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32018L2001"
+ },
+ {
+  "act": "2019/1009",
+  "file": "EU_2019-1009_hnojive_produkty_CZ.docx",
+  "title": "EU fertilising products",
+  "area": "Substrate",
+  "priority": "3",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32019R1009"
+ },
+ {
+  "act": "2022/996",
+  "file": "EU_2022-996_verifikace_udrzitelnosti_CZ.docx",
+  "title": "Verification of sustainability and GHG",
+  "area": "Certification",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32022R0996"
+ },
+ {
+  "act": "2023/2413",
+  "file": "EU_2023-2413_RED_III_CZ.docx",
+  "title": "RED III",
+  "area": "Market",
+  "priority": "1",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32023L2413"
+ },
+ {
+  "act": "2024/1106",
+  "file": "EU_2024-1106_REMIT_II_CZ.docx",
+  "title": "REMIT II",
+  "area": "Market",
+  "priority": "2",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32024R1106"
+ },
+ {
+  "act": "2024/1722",
+  "file": "EU_2024-1722_energy_efficiency_guidelines.pdf",
+  "title": "Interpretation of Art. 4 of Directive 2023/1791",
+  "area": "Energy",
+  "priority": "Н",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024H1722"
+ },
+ {
+  "act": "2024/1785",
+  "file": "EU_2024-1785_IED_2_CZ.docx",
+  "title": "IED 2.0",
+  "area": "Environment",
+  "priority": "2",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32024L1785"
+ },
+ {
+  "act": "2024/1787",
+  "file": "EU_2024-1787_snizovani_emisi_metanu_CZ.docx",
+  "title": "Methane emissions reduction",
+  "area": "Environment",
+  "priority": "2",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32024R1787"
+ },
+ {
+  "act": "2024/1788",
+  "file": "EU_2024-1788_plynarensky_balicek_smernice_CZ.docx",
+  "title": "Gas package — directive",
+  "area": "Gas/Market",
+  "priority": "2",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32024L1788"
+ },
+ {
+  "act": "2024/1789",
+  "file": "EU_2024-1789_plynarensky_balicek_narizeni_CZ.docx",
+  "title": "Gas package — regulation",
+  "area": "Gas/Market",
+  "priority": "2",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32024R1789"
+ },
+ {
+  "act": "C/2025/2238",
+  "file": "EU_C-2025-2238_RED_heating_cooling_guidance.pdf",
+  "title": "RED III guidance on heating and cooling",
+  "area": "Market",
+  "priority": "С",
+  "status": null,
+  "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:C/2025/2238"
+ }
+]

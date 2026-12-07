@@ -1,0 +1,7 @@
+.secrets.local
+.tg_token
+sa_key.json
+data/
+state.json
+__pycache__/
+*.pyc
