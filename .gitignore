@@ -1,7 +1,9 @@
 .secrets.local
+.oauth.json
 .tg_token
 sa_key.json
 data/
 state.json
 __pycache__/
 *.pyc
+.secrets.oauth

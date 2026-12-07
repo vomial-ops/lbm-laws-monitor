@@ -1,4 +1,4 @@
-name: EU laws check
+name: LBM laws check
 
 on:
   schedule:
@@ -9,14 +9,23 @@ permissions:
   contents: write
 
 jobs:
-  eu-check:
+  laws-check:
     runs-on: ubuntu-latest
+    env:
+      LBM_DATA_DIR: ./data
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Проверка чешских законов (e-Sbírka) + замена файлов в Drive
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOOGLE_OAUTH_JSON: ${{ secrets.GOOGLE_OAUTH_JSON }}
+        run: python cz_check.py
 
       - name: Проверка консолидированных версий EU
         env:
@@ -28,7 +37,7 @@ jobs:
         run: |
           git config user.name "lbm-bot"
           git config user.email "bot@lbm.group"
-          git add state_eu.json
+          git add state_eu.json state_cz.json
           if ! git diff --cached --quiet; then
             git commit -m "EU state update $(date -u +%F)"
             git push

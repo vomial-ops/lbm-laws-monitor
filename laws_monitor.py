@@ -172,6 +172,75 @@ def eurlex_markers(laws, max_seconds=180):
     return out
 
 
+def google_access_token():
+    raw = os.environ.get('GOOGLE_OAUTH_JSON')
+    if not raw:
+        return None
+    try:
+        d = json.loads(raw)
+        data = urllib.parse.urlencode({
+            'client_id': d['client_id'],
+            'client_secret': d['client_secret'],
+            'refresh_token': d['refresh_token'],
+            'grant_type': 'refresh_token',
+        }).encode()
+        req = urllib.request.Request('https://oauth2.googleapis.com/token', data=data)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r).get('access_token')
+    except Exception as e:
+        log(f'oauth token error: {type(e).__name__}')
+        return None
+
+
+def sbirka_docx(law, marker):
+    """Скачать официальный DOCX актуальной редакции с e-Sbírka."""
+    date = (marker or '').split('|')[0]
+    if not date:
+        return None
+    path = urllib.parse.urlparse(law['url']).path.rstrip('/') + '/' + date
+    base = 'https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/' + urllib.parse.quote(path, safe='')
+    links = http_json(base + '/odkazy-ke-stazeni')
+    doc_id = (((links.get('informativniZneni') or {}).get('odkazDoc') or {}).get('dokumentId'))
+    if not doc_id:
+        return None
+    url = f'https://e-sbirka.gov.cz/sbr-cache/stahni/informativni-zneni/{doc_id}/DOCX'
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        meta = json.load(r)
+    file_id = meta.get('id')
+    if not file_id:
+        return None
+    dl = f'https://e-sbirka.gov.cz/souborove-sluzby/soubory/{file_id}'
+    req = urllib.request.Request(dl, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        data = r.read()
+    if not data.startswith(b'PK'):
+        log(f'sbirka: unexpected file signature {data[:4]!r}')
+        return None
+    return data
+
+
+def drive_replace(drive_id, content):
+    """Перезаписать существующий файл в Google Drive (ID сохраняется)."""
+    token = google_access_token()
+    if not token:
+        log('drive: no oauth token')
+        return False
+    mime = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+    url = (f'https://www.googleapis.com/upload/drive/v3/files/{drive_id}'
+           f'?uploadType=media&supportsAllDrives=true')
+    req = urllib.request.Request(url, data=content, method='PATCH', headers={
+        'Authorization': 'Bearer ' + token,
+        'Content-Type': mime,
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return r.status == 200
+    except Exception as e:
+        log(f'drive update error {drive_id}: {type(e).__name__}')
+        return False
+
+
 def tg_send(text):
     if os.environ.get('LBM_QUIET') == '1':
         log('quiet mode: notification suppressed')
@@ -248,6 +317,17 @@ def run(mode='check'):
         items.setdefault(law['act'], {'marker': 'manual', 'label': 'ручная проверка', 'url': law['url'],
                                       'checked': None, 'status': law.get('status', ''), 'area': law.get('area', '')})
 
+    updated = []
+    for law, prev, info in changes:
+        if 'e-sbirka' in (law.get('url') or '') and law.get('drive_id'):
+            try:
+                content = sbirka_docx(law, info.get('marker'))
+                if content and drive_replace(law['drive_id'], content):
+                    updated.append(law['act'])
+                    log(f'drive updated: {law["act"]}')
+            except Exception as e:
+                log(f'download {law["act"]} error: {type(e).__name__}')
+
     state['last_run'] = datetime.now(timezone.utc).isoformat()
     if first_run:
         state['first_run'] = state['last_run']
@@ -257,10 +337,11 @@ def run(mode='check'):
     if changes:
         lines = [f'⚖️ <b>LBM: обновления законов</b> ({len(changes)})']
         for law, prev, info in changes[:20]:
+            note = '\n  📄 файл обновлён в Drive' if law['act'] in updated else ''
             lines.append(f'• <b>{law["act"]}</b> — {html.escape(str(law.get("title") or ""))[:80]}\n'
                          f'  было: {html.escape(prev.get("label", "?"))}\n'
                          f'  стало: {html.escape(info.get("label", "?"))}\n'
-                         f'  {html.escape(info.get("url", ""))}')
+                         f'  {html.escape(info.get("url", ""))}{note}')
         tg_send('\n'.join(lines))
     elif first_run:
         tg_send(f'⚖️ <b>LBM: законы</b>\nВзято на контроль: {len(items)} актов. '
