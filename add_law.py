@@ -7,6 +7,7 @@
 import argparse
 import json
 import os
+import re
 import sys
 import urllib.request
 
@@ -40,9 +41,17 @@ def drive_create(name, content):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--act', required=True)
-    ap.add_argument('--url', required=True)
+    ap.add_argument('--url', default='')
     ap.add_argument('--title', default='')
     args = ap.parse_args()
+
+    if not args.url:
+        m = re.match(r'^(\d+)/(\d{4})$', args.act.strip())
+        if m:
+            args.url = f'https://e-sbirka.gov.cz/sb/{m.group(2)}/{int(m.group(1))}'
+    if not args.url:
+        lm.tg_send(f'⚠️ Не понял ссылку для {args.act}: укажите номер вида 123/2026 или полную ссылку')
+        return 1
 
     laws = lm.load_json('laws.json', [])
     if any(l['act'] == args.act for l in laws):
