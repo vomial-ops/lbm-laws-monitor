@@ -44,6 +44,12 @@ def main():
 
     # скачивание и замена файлов в Drive для изменившихся актов
     drive_errors = []
+    if changes:
+        token = lm.google_access_token()
+        if not token:
+            drive_errors.append('GOOGLE_OAUTH_JSON missing or invalid')
+        else:
+            lm.log('google token ok')
     for law, prev, info in changes:
         if not law.get('drive_id'):
             continue

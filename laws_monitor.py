@@ -235,9 +235,11 @@ def drive_replace(drive_id, content):
     })
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
-            return r.status == 200
+            log(f'drive update status {r.status}')
+            return r.status in (200, 201)
     except Exception as e:
-        log(f'drive update error {drive_id}: {type(e).__name__}')
+        code = getattr(e, 'code', None)
+        log(f'drive update error {drive_id}: {type(e).__name__} {code or ""}')
         return False
 
 
