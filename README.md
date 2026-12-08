@@ -22,7 +22,23 @@
   консолидированной версии (`0YYYYTNNNN-YYYYMMDD`).
 - **ČSN (1)** — ручная проверка.
 
-## EU-проверка в GitHub Actions (основной путь)
+## Основная схема: GitHub Actions (CZ + EU + Drive)
+
+Всё считается в репозитории `vomial-ops/lbm-laws-monitor`, workflow
+`.github/workflows/eu-check.yml` («LBM laws check»), ежедневно 08:00 МСК
++ ручной запуск:
+
+- `cz_check.py` — 79 чешских актов (e-Sbírka), state `state_cz.json`;
+- `eu_check.py` — 17 EU-актов (EUR-Lex), state `state_eu.json`;
+- при изменении чешской редакции: скачивается официальный DOCX и
+  **перезаписывается файл в Google Drive** (папка «zakony», ID сохраняется);
+- секреты репозитория: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`,
+  `GOOGLE_OAUTH_JSON`.
+
+Проверено 2026-12-08: CZ 78 уникальных актов за ~4 мин, EU 17, heartbeat
+в @LBM_Group_bot, state коммитится.
+
+## EU-проверка в GitHub Actions (история)
 
 С Fly `publications.europa.eu` недоступен, а Cloudflare Worker ЕС банит (Error 1010).
 Поэтому 18 EU-актов проверяются из **GitHub Actions**:
