@@ -42,23 +42,21 @@ def main():
         items[act] = info
         time.sleep(1)
 
+    # статус OAuth проверяем всегда — heartbeat покажет состояние секрета
+    raw = os.environ.get('GOOGLE_OAUTH_JSON')
+    if not raw:
+        oauth_status = 'secret missing'
+    else:
+        try:
+            json.loads(raw)
+        except Exception as e:
+            oauth_status = f'invalid JSON: {type(e).__name__}, len={len(raw)}'
+        else:
+            oauth_status = (f'token ok (len={len(raw)})' if lm.google_access_token()
+                            else f'token refresh failed: {lm.LAST_OAUTH_ERROR} (len={len(raw)})')
+
     # скачивание и замена файлов в Drive для изменившихся актов
     drive_errors = []
-    if changes:
-        raw = os.environ.get('GOOGLE_OAUTH_JSON')
-        if not raw:
-            drive_errors.append('GOOGLE_OAUTH_JSON missing (env empty)')
-        else:
-            try:
-                json.loads(raw)
-                lm.log(f'oauth secret present, len={len(raw)}')
-            except Exception as e:
-                drive_errors.append(f'GOOGLE_OAUTH_JSON invalid JSON: {type(e).__name__}, len={len(raw)}')
-        token = lm.google_access_token()
-        if not token and not drive_errors:
-            drive_errors.append(f'GOOGLE_OAUTH_JSON present (len={len(raw)}) but token refresh failed: {lm.LAST_OAUTH_ERROR}')
-        elif token:
-            lm.log('google token ok')
     for law, prev, info in changes:
         if not law.get('drive_id'):
             continue
@@ -95,6 +93,7 @@ def main():
 
     if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
         msg = f'✅ LBM CZ: проверено {checked} актов, изменений {len(changes)}, файлов обновлено {len(updated)}'
+        msg += f'\n🔑 OAuth: {oauth_status}'
         if drive_errors:
             msg += '\n⚠️ ' + drive_errors[0]
         ok = lm.tg_send(msg)
