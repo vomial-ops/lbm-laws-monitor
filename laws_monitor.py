@@ -172,9 +172,15 @@ def eurlex_markers(laws, max_seconds=180):
     return out
 
 
+LAST_OAUTH_ERROR = ''
+
+
 def google_access_token():
+    global LAST_OAUTH_ERROR
+    LAST_OAUTH_ERROR = ''
     raw = os.environ.get('GOOGLE_OAUTH_JSON')
     if not raw:
+        LAST_OAUTH_ERROR = 'env empty'
         return None
     try:
         d = json.loads(raw)
@@ -187,7 +193,16 @@ def google_access_token():
         req = urllib.request.Request('https://oauth2.googleapis.com/token', data=data)
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r).get('access_token')
+    except urllib.error.HTTPError as e:
+        try:
+            body = e.read().decode('utf-8', 'replace')
+        except Exception:
+            body = ''
+        LAST_OAUTH_ERROR = f'HTTP {e.code}: {body[:120]}'
+        log(f'oauth token error: {LAST_OAUTH_ERROR}')
+        return None
     except Exception as e:
+        LAST_OAUTH_ERROR = f'{type(e).__name__}: {str(e)[:120]}'
         log(f'oauth token error: {type(e).__name__}')
         return None
 
