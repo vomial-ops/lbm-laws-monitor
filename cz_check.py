@@ -45,10 +45,19 @@ def main():
     # скачивание и замена файлов в Drive для изменившихся актов
     drive_errors = []
     if changes:
-        token = lm.google_access_token()
-        if not token:
-            drive_errors.append('GOOGLE_OAUTH_JSON missing or invalid')
+        raw = os.environ.get('GOOGLE_OAUTH_JSON')
+        if not raw:
+            drive_errors.append('GOOGLE_OAUTH_JSON missing (env empty)')
         else:
+            try:
+                json.loads(raw)
+                lm.log(f'oauth secret present, len={len(raw)}')
+            except Exception as e:
+                drive_errors.append(f'GOOGLE_OAUTH_JSON invalid JSON: {type(e).__name__}, len={len(raw)}')
+        token = lm.google_access_token()
+        if not token and not drive_errors:
+            drive_errors.append('GOOGLE_OAUTH_JSON present but token refresh failed')
+        elif token:
             lm.log('google token ok')
     for law, prev, info in changes:
         if not law.get('drive_id'):
