@@ -4,6 +4,16 @@ on:
   schedule:
     - cron: '0 5 * * *'   # 08:00 МСК
   workflow_dispatch:
+    inputs:
+      law_act:
+        description: 'Номер закона (например 123/2026)'
+        required: false
+      law_url:
+        description: 'Ссылка на официальный источник'
+        required: false
+      law_title:
+        description: 'Название закона (необязательно)'
+        required: false
 
 permissions:
   contents: write
@@ -19,6 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Добавить новый закон (если задан)
+        if: ${{ inputs.law_act != '' && inputs.law_url != '' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOOGLE_OAUTH_JSON: ${{ secrets.GOOGLE_OAUTH_JSON }}
+        run: python add_law.py --act "${{ inputs.law_act }}" --url "${{ inputs.law_url }}" --title "${{ inputs.law_title }}"
 
       - name: Проверка чешских законов (e-Sbírka) + замена файлов в Drive
         env:
@@ -37,7 +55,7 @@ jobs:
         run: |
           git config user.name "lbm-bot"
           git config user.email "bot@lbm.group"
-          git add state_eu.json state_cz.json
+          git add state_eu.json state_cz.json laws.json
           if ! git diff --cached --quiet; then
             git commit -m "EU state update $(date -u +%F)"
             git push
