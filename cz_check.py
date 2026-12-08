@@ -43,18 +43,25 @@ def main():
         time.sleep(1)
 
     # скачивание и замена файлов в Drive для изменившихся актов
+    drive_errors = []
     for law, prev, info in changes:
         if not law.get('drive_id'):
             continue
         try:
             content = lm.sbirka_docx(law, info.get('marker'))
-            if content and lm.drive_replace(law['drive_id'], content):
+            if not content:
+                drive_errors.append(f'{law["act"]}: download returned nothing')
+            elif lm.drive_replace(law['drive_id'], content):
                 updated.append(law['act'])
                 lm.log(f'drive updated: {law["act"]}')
+            else:
+                drive_errors.append(f'{law["act"]}: drive update failed')
         except Exception as e:
+            drive_errors.append(f'{law["act"]}: {type(e).__name__}: {str(e)[:120]}')
             lm.log(f'drive {law["act"]}: {type(e).__name__}')
 
     state['last_run'] = datetime.now(timezone.utc).isoformat()
+    state['last_drive_errors'] = drive_errors
     lm.save_json(STATE_PATH, state)
     lm.log(f'checked {checked}, changes {len(changes)}, updated {len(updated)}, errors {len(errors)}')
 
@@ -72,7 +79,10 @@ def main():
         lm.log('errors: ' + '; '.join(errors[:10]))
 
     if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
-        ok = lm.tg_send(f'✅ LBM CZ: проверено {checked} актов, изменений {len(changes)}, файлов обновлено {len(updated)}')
+        msg = f'✅ LBM CZ: проверено {checked} актов, изменений {len(changes)}, файлов обновлено {len(updated)}'
+        if drive_errors:
+            msg += '\n⚠️ ' + drive_errors[0]
+        ok = lm.tg_send(msg)
         lm.log(f'heartbeat sent: {ok}')
     return 0
 
