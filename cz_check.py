@@ -57,6 +57,7 @@ def main():
 
     # скачивание и замена файлов в Drive для изменившихся актов
     drive_errors = []
+    failed = {}
     for law, prev, info in changes:
         if not law.get('drive_id'):
             continue
@@ -64,14 +65,23 @@ def main():
             content = lm.sbirka_docx(law, info.get('marker'))
             if not content:
                 drive_errors.append(f'{law["act"]}: download returned nothing')
+                failed[law['act']] = prev
             elif lm.drive_replace(law['drive_id'], content):
                 updated.append(law['act'])
                 lm.log(f'drive updated: {law["act"]}')
             else:
                 drive_errors.append(f'{law["act"]}: drive update failed')
+                failed[law['act']] = prev
         except Exception as e:
             drive_errors.append(f'{law["act"]}: {type(e).__name__}: {str(e)[:120]}')
             lm.log(f'drive {law["act"]}: {type(e).__name__}')
+            failed[law['act']] = prev
+
+    # неудачная замена: откатываем маркер, чтобы повторить на следующем прогоне
+    for act, prev in failed.items():
+        if prev:
+            items[act] = prev
+            lm.log(f'marker rolled back for {act} (will retry)')
 
     state['last_run'] = datetime.now(timezone.utc).isoformat()
     state['last_drive_errors'] = drive_errors
