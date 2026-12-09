@@ -132,7 +132,9 @@ def main():
     save_json(STATE_PATH, state)
     log(f'checked {checked}, changes {len(changes)}, errors {len(errors)}')
 
-    source = '⏱ плановый' if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' else '🖐 ручной'
+    planned = (os.environ.get('GITHUB_EVENT_NAME') == 'schedule'
+               or os.environ.get('TRIGGER') == 'cloudflare')
+    source = '⏱ плановый' if planned else '🖐 ручной'
     if changes:
         lines = [f'⚖️ <b>LBM: EU-законы обновились</b> ({len(changes)}) · {source}']
         for law, prev, info in changes[:15]:

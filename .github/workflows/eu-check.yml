@@ -1,10 +1,11 @@
 name: LBM laws check
 
 on:
-  schedule:
-    - cron: '0 5 * * *'   # 08:00 МСК
   workflow_dispatch:
     inputs:
+      trigger:
+        description: 'Источник запуска (cloudflare для планового)'
+        required: false
       law_act:
         description: 'Номер закона (например 123/2026)'
         required: false
@@ -46,12 +47,14 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GOOGLE_OAUTH_JSON: ${{ secrets.GOOGLE_OAUTH_JSON }}
+          TRIGGER: ${{ inputs.trigger }}
         run: python cz_check.py
 
       - name: Проверка консолидированных версий EU
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TRIGGER: ${{ inputs.trigger }}
         run: python eu_check.py
 
       - name: Поиск новых актов по ключевым словам
