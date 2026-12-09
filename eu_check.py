@@ -149,7 +149,7 @@ def main():
 
     # контрольное сообщение при ручном запуске: подтверждает, что секреты Telegram работают
     if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
-        ok = tg_send(f'✅ LBM EU: проверено {checked} актов, изменений {len(changes)}, ошибок {len(errors)}')
+        ok = tg_send(f'✅ LBM EU: проверено {checked} актов, изменений {len(changes)}, ошибок {len(errors)} · {source}')
         log(f'heartbeat sent: {ok}')
     return 0
 

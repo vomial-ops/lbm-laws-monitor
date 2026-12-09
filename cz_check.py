@@ -105,7 +105,7 @@ def main():
         lm.log('errors: ' + '; '.join(errors[:10]))
 
     if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
-        msg = f'✅ LBM CZ: проверено {checked} актов, изменений {len(changes)}, файлов обновлено {len(updated)}'
+        msg = f'✅ LBM CZ: проверено {checked} актов, изменений {len(changes)}, файлов обновлено {len(updated)} · {source}'
         msg += f'\n🔑 OAuth: {oauth_status}'
         if drive_errors:
             msg += '\n⚠️ ' + drive_errors[0]
